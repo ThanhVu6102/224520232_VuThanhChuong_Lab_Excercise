@@ -1,0 +1,77 @@
+/* A container cannot query itself: the wrapper is the container, the grid reacts. */
+.container {
+  container-type: inline-size;
+  container-name: chatWorkspace;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 16px;
+  padding: 16px;
+  max-width: 1080px;
+  margin: auto;
+}
+.drawer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.roomBtn {
+  min-height: 44px;
+  text-align: start;
+}
+.roomBtn[aria-current="true"] {
+  outline: 2px solid var(--accent);
+}
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.log {
+  list-style: none;
+  margin: 0;
+  padding: 12px;
+  min-height: 240px;
+  max-height: 55dvh;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.bubble {
+  background: #161f30;
+  color: #f8fafc;
+  padding: 8px 12px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+.bubble small {
+  display: block;
+  color: #cbd5e1;
+}
+.form {
+  display: flex;
+  gap: 8px;
+}
+.form input {
+  flex: 1;
+  min-height: 44px;
+  padding: 0 12px;
+}
+.sendBtn {
+  min-height: 44px;
+  min-width: 44px;
+}
+.notice {
+  margin: 0;
+  color: var(--muted);
+}
+@container chatWorkspace (max-width: 600px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
