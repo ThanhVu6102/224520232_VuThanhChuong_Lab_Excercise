@@ -1,0 +1,166 @@
+:root {
+  --header-h: 64px;
+  --bg: #0b1220;
+  --surface: #111a2e;
+  --text: #f8fafc;
+  --muted: #cbd5e1;
+  --border: #334155;
+  --accent: #38bdf8;
+  --btn-bg: #1d4ed8;
+}
+:root[data-theme="light"] {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --text: #182b43;
+  --muted: #475569;
+  --border: #cbd5e1;
+  --accent: #174cba;
+  --btn-bg: #174cba;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  justify-content: center;
+  background: var(--btn-bg);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+select {
+  min-height: 44px;
+}
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 clamp(8px, 3vw, 24px);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+.app-header h1 {
+  font-size: clamp(0.95rem, 2.5vw, 1.25rem);
+  margin: 0;
+  margin-inline-end: auto;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tabs {
+  display: flex;
+  gap: 6px;
+}
+.tabs button[aria-current="page"] {
+  outline: 2px solid var(--accent);
+}
+.icon-btn {
+  padding: 8px;
+}
+.theme-toggle .icon-dark,
+:root[data-theme="light"] .theme-toggle .icon-light {
+  display: none;
+}
+:root[data-theme="light"] .theme-toggle .icon-dark {
+  display: inline;
+}
+
+/* Ex 0.2: no fixed 800px box - the grid adapts to its own container width. */
+.evidence-container {
+  container-type: inline-size;
+  max-width: 1080px;
+  margin: auto;
+  padding: 16px;
+}
+.evidence-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+.grid-layout {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr;
+}
+@container (min-width: 520px) {
+  .grid-layout {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@container (min-width: 820px) {
+  .grid-layout {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.evidence-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+.evidence-card h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+.evidence-card dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 12px;
+  margin: 0;
+}
+.evidence-card dt {
+  color: var(--muted);
+}
+.evidence-card dd {
+  margin: 0;
+}
+.pagination {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+}
+.endorse-btn {
+  background: #be123c;
+}
