@@ -1,0 +1,69 @@
+.reels-viewport {
+  height: calc(100dvh - var(--header-h));
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  background: #000;
+}
+.reel-card {
+  position: relative;
+  height: calc(100dvh - var(--header-h));
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  overflow: hidden;
+}
+.reel-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.reel-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 16px;
+  color: #f8fafc;
+  background: linear-gradient(transparent, rgb(0 0 0 / 0.8));
+}
+.reel-overlay h3 {
+  margin: 0 0 8px;
+}
+.reel-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.reel-status {
+  min-height: 1.6em;
+  margin: 4px 0 0;
+}
+.ticker {
+  position: absolute;
+  top: 0;
+  inset-inline: 0;
+  overflow: hidden;
+  background: rgb(0 0 0 / 0.6);
+  color: #a3e635;
+  font-family: ui-monospace, monospace;
+  white-space: nowrap;
+}
+.ticker-track {
+  display: inline-flex;
+  gap: 2rem;
+  padding: 4px 0;
+  animation: marquee 12s linear infinite;
+  will-change: transform;
+}
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+    transform: none;
+  }
+}
