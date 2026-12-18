@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+server/node_modules/
+mcp-audit-server/node_modules/
+
+# Build outputs
+dist/
+server/dist/
+mcp-audit-server/dist/
+
+# Environment variables (strictly gitignored per Lab 6)
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# Logs & OS
+*.log
+.DS_Store
