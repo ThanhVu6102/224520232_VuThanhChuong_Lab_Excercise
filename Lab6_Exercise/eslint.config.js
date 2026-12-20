@@ -6,7 +6,7 @@ import reactHooks from "eslint-plugin-react-hooks";
 import jsxA11y from "eslint-plugin-jsx-a11y";
 
 export default tseslint.config(
-  { ignores: ["dist/**", "node_modules/**", "server/node_modules/**", "mcp-audit-server/**"] },
+  { ignores: ["dist/**", "node_modules/**", "server/node_modules/**", "mcp-audit-server/**", "agent/**", "tests/**"] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

@@ -85,6 +85,32 @@ export function createAuditServer() {
     },
   );
 
+  server.registerTool(
+    "propose_a11y_patch",
+    {
+      description:
+        "Generates a unified diff patch for detected WCAG 2.2 AA violations. Mutating action: requires user-approval before applying.",
+      inputSchema: z.object({
+        file: z.string().min(1),
+        target: z.string().min(1),
+        replacement: z.string().min(1),
+      }),
+      outputSchema: z.object({
+        requiresUserApproval: z.literal(true),
+        file: z.string(),
+        unifiedDiff: z.string(),
+      }),
+    },
+    async ({ file, target, replacement }) => {
+      console.error(`[INFO] Generating unified a11y patch proposal for ${file}...`);
+      const unifiedDiff = [`--- a/${file}`, `+++ b/${file}`, `@@ -1 +1 @@`, `-${target}`, `+${replacement}`].join("\n");
+      return {
+        content: [{ type: "text", text: unifiedDiff }],
+        structuredContent: { requiresUserApproval: true as const, file, unifiedDiff },
+      };
+    },
+  );
+
   return server;
 }
 

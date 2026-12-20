@@ -3,6 +3,7 @@ import { fireEvent, render, screen } from "@testing-library/react";
 import { EvidencePostCard } from "./components/EvidencePostCard";
 import { MediaUpload } from "./components/MediaUpload";
 import { mergeDeltaPost } from "./hooks/useSocialFeed";
+import { initObservability, trackCoreWebVitals } from "./lib/observability";
 import { PostSchema, RegisterPayloadSchema, type Post } from "./types/post";
 
 const samplePost: Post = {
@@ -56,5 +57,12 @@ describe("Lab 6 Frontend (Exercises 0.1–0.2 & Sprints 1–2)", () => {
     expect(screen.getByRole("alert")).toHaveTextContent("File exceeds 5MB limit.");
     expect(fetchSpy).not.toHaveBeenCalled();
     fetchSpy.mockRestore();
+  });
+
+  it("validates Core Web Vitals budgets and skips Sentry init when DSN is unset", () => {
+    expect(initObservability()).toBe(false);
+    expect(trackCoreWebVitals({ name: "LCP", value: 1800 })).toBe(true);
+    expect(trackCoreWebVitals({ name: "INP", value: 250 })).toBe(false);
+    expect(trackCoreWebVitals({ name: "CLS", value: 0.05 })).toBe(true);
   });
 });
