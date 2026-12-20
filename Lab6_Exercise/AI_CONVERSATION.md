@@ -1572,3 +1572,545 @@ Node.js v20.20.0
 Created At: 2026-12-18T16:00:14+07:00
 Completed At: 2026-12-18T16:00:14+07:00
 Created file.
+
+## Assistant
+
+Created At: 2026-12-18T16:00:14+07:00
+Completed At: 2026-12-18T16:00:17+07:00
+Command exited with code 0.
+
+Command output:
+Wrote Lab6_Exercise/AI_CONVERSATION.md, lines: 537
+
+## Assistant
+
+Created At: 2026-12-18T16:00:25+07:00
+Completed At: 2026-12-18T16:00:26+07:00
+Made 1 replacement in C:\Users\ASUS\.gemini\antigravity\brain\e2aee691-3f8e-49b3-83d0-a1a6d247a8e6\scratch\docx-gen\generate-report.mjs starting at line 20 (+2/-0 lines).
+
+## Assistant
+
+Created At: 2026-12-18T16:00:26+07:00
+Completed At: 2026-12-18T16:00:27+07:00
+Made 1 replacement in C:\Users\ASUS\.gemini\antigravity\brain\e2aee691-3f8e-49b3-83d0-a1a6d247a8e6\scratch\docx-gen\generate-report.mjs starting at line 131 (+15/-2 lines).
+
+## Assistant
+
+Created At: 2026-12-18T16:00:33+07:00
+Completed At: 2026-12-18T16:00:42+07:00
+Command exited with code 1.
+
+Command output:
+node:fs:573
+  return binding.open(
+                 ^
+
+Error: EBUSY: resource busy or locked, open 'D:\Documents\24520232_VuThanhChuong_Lab_Exercise\24520232_VuThanhChuong_Lab6_Exercise.docx'
+    at Object.openSync (node:fs:573:18)
+    at Object.writeFileSync (node:fs:2393:35)
+    at file:///C:/Users/ASUS/.gemini/antigravity/brain/e2aee691-3f8e-49b3-83d0-a1a6d247a8e6/scratch/docx-gen/generate-report.mjs:274:4 {
+  errno: -4082,
+  code: 'EBUSY',
+  syscall: 'open',
+  path: 'D:\\Documents\\24520232_VuThanhChuong_Lab_Exercise\\24520232_VuThanhChuong_Lab6_Exercise.docx'
+}
+
+Node.js v20.20.0
+
+## Assistant
+
+Created At: 2026-12-18T16:00:34+07:00
+Completed At: 2026-12-18T16:01:23+07:00
+Command exited with code 0.
+
+Command output:
+warning: in the working copy of 'Lab6_Exercise/AI_CONVERSATION.md', LF will be replaced by CRLF the next time Git touches it
+[main debd804] docs(lab6): add AI conversation log and update report links
+ 1 file changed, 1574 insertions(+)
+ create mode 100644 Lab6_Exercise/AI_CONVERSATION.md
+To https://github.com/ThanhVu6102/224520232_VuThanhChuong_Lab_Excercise
+   4c21214..debd804  main -> main
+
+## Assistant
+
+Đã tạo và push file đoạn chat [AI_CONVERSATION.md](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/AI_CONVERSATION.md) lên GitHub:
+
+- **Commit:** `debd804` (`docs(lab6): add AI conversation log and update report links`)
+- **Link AI conversation:** https://github.com/ThanhVu6102/224520232_VuThanhChuong_Lab_Excercise/blob/main/Lab6_Exercise/AI_CONVERSATION.md
+- **Link Commit code:** https://github.com/ThanhVu6102/224520232_VuThanhChuong_Lab_Excercise/commit/4c21214
+
+Tuy nhiên, khi cập nhật lại [24520232_VuThanhChuong_Lab6_Exercise.docx](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/24520232_VuThanhChuong_Lab6_Exercise.docx) để điền 2 link trên, hệ thống báo **`EBUSY: resource busy or locked`** (do file `.docx` đang được mở trong Word/ứng dụng khác). Bạn vui lòng đóng file Word đó lại rồi nhắn mình chạy lại bước cập nhật + push file báo cáo nhé.
+
+---
+
+## User
+
+tiếp tục hoàn thành các exercise từ sau 2.1
+
+## Assistant
+
+Created At: 2026-12-20T00:39:56+07:00
+Completed At: 2026-12-20T00:40:02+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-20T00:39:56+07:00
+Completed At: 2026-12-20T00:40:02+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-20T00:39:57+07:00
+Completed At: 2026-12-20T00:40:02+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:39:57+07:00
+Completed At: 2026-12-20T00:40:02+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:39:58+07:00
+Completed At: 2026-12-20T00:40:03+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:39:59+07:00
+Completed At: 2026-12-20T00:40:03+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:40:00+07:00
+Completed At: 2026-12-20T00:40:03+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:40:01+07:00
+Completed At: 2026-12-20T00:40:03+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:40:14+07:00
+Completed At: 2026-12-20T00:40:15+07:00
+Made 1 replacement in d:\Documents\24520232_VuThanhChuong_Lab_Exercise\Lab6_Exercise\mcp-audit-server\src\index.ts starting at line 88 (+26/-0 lines).
+
+## Assistant
+
+Created At: 2026-12-20T00:40:26+07:00
+Completed At: 2026-12-20T00:40:34+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-20T00:40:26+07:00
+Completed At: 2026-12-20T00:40:34+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-20T00:40:27+07:00
+Completed At: 2026-12-20T00:40:35+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:40:30+07:00
+Completed At: 2026-12-20T00:40:35+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:40:32+07:00
+Completed At: 2026-12-20T00:40:35+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:40:32+07:00
+Completed At: 2026-12-20T00:40:35+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:40:34+07:00
+Completed At: 2026-12-20T00:40:35+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:40:46+07:00
+Completed At: 2026-12-20T00:40:50+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-20T00:40:46+07:00
+Completed At: 2026-12-20T00:40:51+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-20T00:40:47+07:00
+Completed At: 2026-12-20T00:40:51+07:00
+Created file.
+
+## Assistant
+
+Created At: 2026-12-20T00:40:48+07:00
+Completed At: 2026-12-20T00:40:51+07:00
+Made 1 replacement in d:\Documents\24520232_VuThanhChuong_Lab_Exercise\Lab6_Exercise\src\main.tsx starting at line 1 (+3/-0 lines).
+
+## Assistant
+
+Created At: 2026-12-20T00:40:48+07:00
+Completed At: 2026-12-20T00:40:51+07:00
+Made 1 replacement in d:\Documents\24520232_VuThanhChuong_Lab_Exercise\Lab6_Exercise\.env.example starting at line 7 (+1/-0 lines).
+
+## Assistant
+
+Created At: 2026-12-20T00:40:48+07:00
+Completed At: 2026-12-20T00:40:51+07:00
+Made 1 replacement in d:\Documents\24520232_VuThanhChuong_Lab_Exercise\Lab6_Exercise\package.json starting at line 19 (+3/-1 lines).
+
+## Assistant
+
+Created At: 2026-12-20T00:40:49+07:00
+Completed At: 2026-12-20T00:40:52+07:00
+Made 1 replacement in d:\Documents\24520232_VuThanhChuong_Lab_Exercise\Lab6_Exercise\eslint.config.js starting at line 9 (+1/-1 lines).
+
+## Assistant
+
+Created At: 2026-12-20T00:40:49+07:00
+Completed At: 2026-12-20T00:40:52+07:00
+Made 1 replacement in d:\Documents\24520232_VuThanhChuong_Lab_Exercise\Lab6_Exercise\src\lab6.test.tsx starting at line 5 (+1/-0 lines).
+
+## Assistant
+
+Created At: 2026-12-20T00:40:50+07:00
+Completed At: 2026-12-20T00:40:52+07:00
+Made 1 replacement in d:\Documents\24520232_VuThanhChuong_Lab_Exercise\Lab6_Exercise\src\lab6.test.tsx starting at line 57 (+7/-0 lines).
+
+## Assistant
+
+Created At: 2026-12-20T00:41:05+07:00
+Completed At: 2026-12-20T00:41:05+07:00
+Made 1 replacement in d:\Documents\24520232_VuThanhChuong_Lab_Exercise\Lab6_Exercise\.gitignore starting at line 4 (+1/-0 lines).
+
+## Assistant
+
+Created At: 2026-12-20T00:41:16+07:00
+Completed At: 2026-12-20T00:41:19+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-20T00:41:16+07:00
+Completed At: 2026-12-20T00:41:20+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-20T00:41:16+07:00
+Tool is running as a background task with task id: e2aee691-3f8e-49b3-83d0-a1a6d247a8e6/task-230
+Task Description: cd Lab6_Exercise; npm install
+Task logs are available at: file:///C:/Users/ASUS/.gemini/antigravity/brain/e2aee691-3f8e-49b3-83d0-a1a6d247a8e6/.system_generated/tasks/task-230.log
+Log output:
+<truncated 190 lines>
+}
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@opentelemetry/core@3.1.1',
+npm warn EBADENGINE   required: { node: '>=22.15.0' },
+npm warn EBADENGINE   current: { node: 'v20.20.0', npm: '11.11.0' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@opentelemetry/resources@3.1.1',
+npm warn EBADENGINE   required: { node: '>=22.15.0' },
+npm warn EBADENGINE   current: { node: 'v20.20.0', npm: '11.11.0' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@opentelemetry/sdk-logs@3.1.1',
+npm warn EBADENGINE   required: { node: '>=22.15.0' },
+npm warn EBADENGINE   current: { node: 'v20.20.0', npm: '11.11.0' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@opentelemetry/sdk-trace@3.1.1',
+npm warn EBADENGINE   required: { node: '>=22.15.0' },
+npm warn EBADENGINE   current: { node: 'v20.20.0', npm: '11.11.0' }
+npm warn EBADENGINE }
+
+YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
+ DO NOTHING ELSE.
+
+## Assistant
+
+Created At: 2026-12-20T00:41:16+07:00
+Completed At: 2026-12-20T00:41:51+07:00
+Command exited with code 0.
+
+Command output:
+
+added 58 packages, and audited 59 packages in 9s
+
+18 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+## Assistant
+
+Created At: 2026-12-20T00:42:02+07:00
+Completed At: 2026-12-20T00:42:04+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-20T00:42:03+07:00
+Tool is running as a background task with task id: e2aee691-3f8e-49b3-83d0-a1a6d247a8e6/task-235
+Task Description: cd Lab6_Exercise; npm run check
+Task logs are available at: file:///C:/Users/ASUS/.gemini/antigravity/brain/e2aee691-3f8e-49b3-83d0-a1a6d247a8e6/.system_generated/tasks/task-235.log
+Log output:
+
+> lab6-media-social-agentic@1.0.0 check
+> npm run typecheck && npm run lint && npm run test && npm run build
+
+
+> lab6-media-social-agentic@1.0.0 typecheck
+> tsc --noEmit
+
+
+> lab6-media-social-agentic@1.0.0 lint
+> eslint . --max-warnings 0
+
+
+YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
+ DO NOTHING ELSE.
+
+## Assistant
+
+Created At: 2026-12-20T00:42:03+07:00
+Completed At: 2026-12-20T00:42:22+07:00
+Command exited with code 0.
+
+Command output:
+
+> lab6-qa-agent@1.0.0 typecheck
+> tsc --noEmit
+
+
+> lab6-qa-agent@1.0.0 test
+> vitest run
+
+
+ RUN  v4.1.12 D:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/agent
+
+ ✓ qaAgent.test.ts (2 tests) 30ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  00:42:21
+   Duration  626ms (transform 76ms, setup 0ms, import 339ms, tests 30ms, environment 0ms)
+
+## Assistant
+
+Created At: 2026-12-20T00:42:03+07:00
+Completed At: 2026-12-20T00:42:28+07:00
+Command exited with code 0.
+
+Command output:
+
+> mcp-audit-server@2.0.0 typecheck
+> tsc --noEmit
+
+
+> mcp-audit-server@2.0.0 test
+> vitest run
+
+
+ RUN  v4.1.12 D:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/mcp-audit-server
+
+ ✓ src/audit.test.ts (2 tests) 40ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  00:42:28
+   Duration  424ms (transform 52ms, setup 0ms, import 82ms, tests 40ms, environment 0ms)
+
+## Assistant
+
+Created At: 2026-12-20T00:42:03+07:00
+Tool is running as a background task with task id: e2aee691-3f8e-49b3-83d0-a1a6d247a8e6/task-238
+Task Description: cd Lab6_Exercise\server; npm run typecheck; if ($?) { npm test }
+Task logs are available at: file:///C:/Users/ASUS/.gemini/antigravity/brain/e2aee691-3f8e-49b3-83d0-a1a6d247a8e6/.system_generated/tasks/task-238.log
+Log output:
+
+> lab6-server@1.0.0 typecheck
+> tsc --noEmit
+
+
+> lab6-server@1.0.0 test
+> vitest run
+
+
+ RUN  v4.1.12 D:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/server
+
+
+YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
+ DO NOTHING ELSE.
+
+## Assistant
+
+Đang chờ hoàn tất bộ test của `Lab6_Exercise/server` (frontend, agent và MCP server đã pass).
+
+## Assistant
+
+Created At: 2026-12-20T00:42:59+07:00
+Completed At: 2026-12-20T00:42:59+07:00
+OK
+
+## Assistant
+
+Đã hoàn thành toàn bộ các exercise từ sau 2.1 (**Exercises 2.2, 3.1, 3.2**) trong `Lab6_Exercise/`:
+
+1. **Exercise 2.2 (Bounded ToolLoopAgent & MCP Patch Proposal)**
+   - [qaAgent.ts](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/agent/qaAgent.ts) & [mcpTools.ts](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/agent/mcpTools.ts): Cấu hình `ToolLoopAgent` với `stopWhen: stepCountIs(15)` và gate phê duyệt con người (`needsApproval: true`, `toolApproval: { applyPatch: "user-approval" }`) cho tool ghi/vá lỗi.
+   - [index.ts](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/mcp-audit-server/src/index.ts): Bổ sung tool thứ 3 `propose_a11y_patch` sinh unified diff kèm `requiresUserApproval: true`.
+   - [qaAgent.test.ts](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/agent/qaAgent.test.ts): Kiểm tra giới hạn 15 bước, cờ `needsApproval`, và chạy `scanSecretsTool` + `auditWcagTool` trên `src/`.
+
+2. **Exercise 3.1 (AGENTS.md, AI_FAILURE_AUDIT.md, CI & Playwright E2E)**
+   - [AGENTS.md](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/AGENTS.md): Quy định tech stack được duyệt, pipeline kiểm chứng bắt buộc và các pattern bị cấm theo chuẩn AAIF.
+   - [AI_FAILURE_AUDIT.md](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/AI_FAILURE_AUDIT.md): Ghi nhận 4 sự cố thực tế (MCP v2 subpath, `vite-env.d.ts`, Vitest config inheritance, `stepCountIs`) theo cấu trúc 4 phần.
+   - [ci.yml](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/.github/workflows/ci.yml): Pipeline GitHub Actions chạy `typecheck`, `lint`, `vitest` cho cả 4 package và Playwright E2E.
+   - [playwright.config.ts](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/playwright.config.ts) & [feed.spec.ts](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/tests/e2e/feed.spec.ts): Suite E2E kiểm tra nút `aria-pressed` và modal `<dialog>` có `<label>`.
+
+3. **Exercise 3.2 (Observability & Core Web Vitals)**
+   - [observability.ts](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/src/lib/observability.ts) & [main.tsx](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/src/main.tsx): Tích hợp `@sentry/react` (`browserTracingIntegration`) và `trackCoreWebVitals` kiểm tra ngưỡng `LCP <= 2500ms`, `INP <= 200ms`, `CLS <= 0.1`.
+
+### Kết quả kiểm tra đã chạy
+
+- Frontend (`Lab6_Exercise`): `npm run check` (`tsc --noEmit`, `eslint . --max-warnings 0`, `vitest run` 5/5 trong [lab6.test.tsx](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/src/lab6.test.tsx), `vite build`) — **pass**.
+- QA Agent (`Lab6_Exercise/agent`): `tsc --noEmit` và `vitest run` (2/2 trong [qaAgent.test.ts](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/Lab6_Exercise/agent/qaAgent.test.ts)) — **pass**.
+- MCP Audit Server (`Lab6_Exercise/mcp-audit-server`): `tsc --noEmit` và `vitest run` (2/2) — **pass**.
+- Backend (`Lab6_Exercise/server`): `tsc --noEmit` và `vitest run` (5/5 với `mongodb-memory-server`) — **pass**.
+
+Chưa chạy `npx playwright test` (do chưa cài Playwright Chromium browser binary) và chưa gọi LLM thật qua `ToolLoopAgent` hay gửi telemetry tới Sentry DSN thật; các thay đổi mới cũng chưa được commit lên GitHub.
+
+---
+
+## User
+
+push/commit chưa
+
+## Assistant
+
+Created At: 2026-12-20T16:16:42+07:00
+Completed At: 2026-12-20T16:16:42+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-20T16:16:42+07:00
+Completed At: 2026-12-20T16:16:44+07:00
+Command exited with code 0.
+
+Command output:
+ M Lab6_Exercise/.env.example
+ M Lab6_Exercise/.gitignore
+ M Lab6_Exercise/eslint.config.js
+ M Lab6_Exercise/mcp-audit-server/src/index.ts
+ M Lab6_Exercise/package-lock.json
+ M Lab6_Exercise/package.json
+ M Lab6_Exercise/src/lab6.test.tsx
+ M Lab6_Exercise/src/main.tsx
+?? 24520232_VuThanhChuong_Lab3_Exercise.docx
+?? 24520232_VuThanhChuong_Lab3_Exercise.pdf
+?? 24520232_VuThanhChuong_Lab4_Exercise.docx
+?? 24520232_VuThanhChuong_Lab5_Exercise.docx
+?? 24520232_VuThanhChuong_Lab5_Exercise.pdf
+?? Lab3_Exercise/Lab3_Exercise1/.vscode/
+?? Lab6_Exercise/.github/
+?? Lab6_Exercise/AGENTS.md
+?? Lab6_Exercise/AI_FAILURE_AUDIT.md
+?? Lab6_Exercise/agent/
+?? Lab6_Exercise/playwright.config.ts
+?? Lab6_Exercise/src/lib/observability.ts
+?? Lab6_Exercise/tests/
+
+## Assistant
+
+Created At: 2026-12-20T16:16:54+07:00
+Completed At: 2026-12-20T16:17:24+07:00
+Command exited with code 0.
+
+Command output:
+warning: in the working copy of 'Lab6_Exercise/.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/eslint.config.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/mcp-audit-server/src/index.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/src/lab6.test.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/src/main.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/.github/workflows/ci.yml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/AGENTS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/AI_FAILURE_AUDIT.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/agent/mcpTools.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/agent/package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/agent/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/agent/qaAgent.test.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/agent/qaAgent.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/agent/tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/agent/vitest.config.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/playwright.config.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/src/lib/observability.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Lab6_Exercise/tests/e2e/feed.spec.ts', LF will be replaced by CRLF the next time Git touches it
+[main 8876d5a] feat(lab6): add Exercises 2.2-3.2 (ToolLoopAgent, AGENTS.md, CI, E2E, Sentry)
+ 21 files changed, 1925 insertions(+), 2 deletions(-)
+ create mode 100644 Lab6_Exercise/.github/workflows/ci.yml
+ create mode 100644 Lab6_Exercise/AGENTS.md
+ create mode 100644 Lab6_Exercise/AI_FAILURE_AUDIT.md
+ create mode 100644 Lab6_Exercise/agent/mcpTools.ts
+ create mode 100644 Lab6_Exercise/agent/package-lock.json
+ create mode 100644 Lab6_Exercise/agent/package.json
+ create mode 100644 Lab6_Exercise/agent/qaAgent.test.ts
+ create mode 100644 Lab6_Exercise/agent/qaAgent.ts
+ create mode 100644 Lab6_Exercise/agent/tsconfig.json
+ create mode 100644 Lab6_Exercise/agent/vitest.config.ts
+ create mode 100644 Lab6_Exercise/playwright.config.ts
+ create mode 100644 Lab6_Exercise/src/lib/observability.ts
+ create mode 100644 Lab6_Exercise/tests/e2e/feed.spec.ts
+To https://github.com/ThanhVu6102/224520232_VuThanhChuong_Lab_Excercise
+   debd804..8876d5a  main -> main
+
+## Assistant
+
+Đã commit và push toàn bộ phần **Exercises 2.2–3.2** (21 files) lên nhánh `main` ngay bây giờ:
+
+- **Commit:** `8876d5a` — `feat(lab6): add Exercises 2.2-3.2 (ToolLoopAgent, AGENTS.md, CI, E2E, Sentry)`
+- **URL:** https://github.com/ThanhVu6102/224520232_VuThanhChuong_Lab_Excercise/commit/8876d5a
+
+Nếu bạn muốn cập nhật thêm các phần Exercises 2.2–3.2 vào file báo cáo [24520232_VuThanhChuong_Lab6_Exercise.docx](file:///d:/Documents/24520232_VuThanhChuong_Lab_Exercise/24520232_VuThanhChuong_Lab6_Exercise.docx) (nhớ đóng Word nếu đang mở), cứ nhắn mình làm tiếp nhé.
+
+---
+
+## User
+
+cập nhật đi
+
+## Assistant
+
+Created At: 2026-12-21T00:24:54+07:00
+Completed At: 2026-12-21T00:24:55+07:00
+OK
+
+## Assistant
+
+Created At: 2026-12-21T00:24:54+07:00
+Completed At: 2026-12-21T00:24:56+07:00
+OK
